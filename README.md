@@ -31,12 +31,34 @@ Este repositório também serve como **registro público de autoria e data de cr
 
 O site segue uma lista de 19 regras de conformidade para sites criados com IA não gerarem problema jurídico, incluindo: política de privacidade, termos de uso, política de cookies com banner funcional, política de troca/reembolso, consentimento explícito nos formulários, coleta mínima de dados, nenhum rastreamento ou embed de terceiros, acessibilidade (contraste, textos alternativos, navegação por teclado), nenhum depoimento falso, dados de identificação da empresa, imagens livres de direitos com crédito, e referência à LGPD e ao Código de Defesa do Consumidor.
 
-## Tecnologia
+## Tecnologia e estrutura do código
 
-- HTML, CSS e JavaScript simples, em um único arquivo (`index.html`)
-- Sem dependências externas de rastreamento
+O código-fonte completo do site está neste repositório, organizado em arquivos separados e legíveis:
+
+```
+innova-tech-site/
+├── index.html          # Estrutura e conteúdo de todas as páginas/seções
+├── css/
+│   └── style.css       # Estilos: layout estilo Apple, responsividade e animações
+├── js/
+│   └── script.js       # Interações: abas de navegação, banner de cookies,
+│                       # teleprompter do pronunciamento, FAQ e formulários
+├── assets/             # Fotografias ilustrativas (Pexels/Unsplash, com crédito)
+│   ├── hero-casa-inteligente.jpg
+│   ├── produto-smarthome.jpg
+│   ├── produto-innova-sense.jpg
+│   ├── produto-innova-light.jpg
+│   ├── produto-aplicativo.jpg
+│   ├── servicos-dispositivos.jpg
+│   ├── central-do-cliente-suporte.jpg
+│   └── sobre-equipe.jpg
+└── README.md           # Este arquivo: razão, conteúdo e autoria do projeto
+```
+
+- HTML, CSS e JavaScript simples, sem framework e sem dependências externas de rastreamento
 - Responsivo para projeção, desktop e celular, com barra de abas de navegação visível também no mobile
-- Deploy publicado na Vercel
+- Para rodar localmente, basta abrir o `index.html` no navegador ou servir a pasta com qualquer servidor estático
+- Deploy publicado na Vercel a partir deste repositório: https://innova-tech-site.vercel.app
 
 ## Autoria
 
